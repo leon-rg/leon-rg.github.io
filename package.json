@@ -1,0 +1,11 @@
+{
+  "name": "leon-rg",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-blog.mjs"
+  },
+  "devDependencies": {
+    "marked": "^16.0.0"
+  }
+}

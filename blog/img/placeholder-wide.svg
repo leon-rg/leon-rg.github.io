@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title">
+  <title id="title">Marcador de posición horizontal de 1200 por 675 píxeles</title>
+  <rect width="1200" height="675" fill="#161616"/>
+  <g stroke="#ffffff" stroke-opacity="0.035">
+    <path d="M0 168.75H1200M0 337.5H1200M0 506.25H1200"/>
+    <path d="M300 0V675M600 0V675M900 0V675"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="673" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+  <g fill="#666" font-family="'Cascadia Code', 'Fira Code', monospace" text-anchor="middle">
+    <text x="600" y="332" font-size="30" letter-spacing="6">IMAGEN</text>
+    <text x="600" y="374" font-size="16" letter-spacing="4">1200 × 675</text>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.18">
+    <path d="M32 52V32H52M1148 32H1168V52M1168 623V643H1148M52 643H32V623"/>
+  </g>
+</svg>

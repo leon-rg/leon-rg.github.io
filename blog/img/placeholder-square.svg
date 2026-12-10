@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title">
+  <title id="title">Marcador de posición cuadrado de 800 por 800 píxeles</title>
+  <rect width="800" height="800" fill="#161616"/>
+  <g stroke="#ffffff" stroke-opacity="0.035">
+    <path d="M0 200H800M0 400H800M0 600H800"/>
+    <path d="M200 0V800M400 0V800M600 0V800"/>
+  </g>
+  <rect x="1" y="1" width="798" height="798" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+  <g fill="#666" font-family="'Cascadia Code', 'Fira Code', monospace" text-anchor="middle">
+    <text x="400" y="395" font-size="28" letter-spacing="6">IMAGEN</text>
+    <text x="400" y="435" font-size="15" letter-spacing="4">800 × 800</text>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.18">
+    <path d="M32 52V32H52M748 32H768V52M768 748V768H748M52 768H32V748"/>
+  </g>
+</svg>
